@@ -100,6 +100,7 @@ Based on the [OSINT Brazuca Project](https://github.com/osintbrazuca/osint-brazu
 - [Infraero Flight Consultation](http://voos.infraero.gov.br/voos/index.aspx) - Flight information
 - [FAB Authority Flights](https://www.fab.mil.br/voos) - Brazilian authorities flight information
 - [ANTAQ Datasets](https://aquarela.antaq.gov.br/) - National Agency for Waterway Transportation data
+- [Phantom Tide](https://phantom.labs.jamessawyer.co.uk) - Public monitoring map for restricted airspace, maritime activity, and incidents
 
 ## People
 ### Personal Data and Background
